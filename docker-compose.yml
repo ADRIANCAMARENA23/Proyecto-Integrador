@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  base_datos:
+    image: mysql:8.0
+    container_name: mysql_cafeteria
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root_password_clase
+      MYSQL_DATABASE: cafeteria_el_aroma 
+    ports:
+      - "3307:3306"
+    volumes:
+      - ./mysql_data:/var/lib/mysql
+      - ./sql/creation_estructura.sql:/docker-entrypoint-initdb.d/init.sql
