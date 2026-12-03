@@ -18,7 +18,7 @@ Sistema de gestión de base de datos relacional para una cafetería, implementad
 2. Compilar los archivos Java (incluyendo el driver en el classpath):
    `javac -cp ".;mysql-connector-j-8.0.33.jar" *.java`
 3. Ejecutar la aplicación:
-   `java -cp ".;mysql-connector-j-8.0.33.jar" FormularioProducto` (o el formulario deseado).
+   `java -cp ".;mysql-connector-j-8.0.33.jar" CRUD_Productos (o el archivo deseado dentr de src).
 
 ## Estructura del proyecto
 * `/sql/creation_estructura.sql`: Script DDL de creación de tablas normalizadas.
